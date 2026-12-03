@@ -23,7 +23,7 @@ class TranslateTag:
             "extra_body_json": ("STRING", {"default": "{}", "multiline": True, "tooltip": "服务商额外参数，如 temperature、chat_template_kwargs；原样发送"}),
             "refresh_seed": ("INT", {"default": 0, "min": 0, "max": 2147483647, "tooltip": "相同输入由 ComfyUI 缓存；更改此值重新请求"}),
         }, "optional": {
-            "prompt_order": (list(PROMPT_ORDERS), {"default": "Anima 社区编排", "tooltip": "仅标签模式生效。Anima 社区编排：按角色组织外貌、服装、动作，明确互动关系；自动编排：通用画面重点判断；关闭：保留原文顺序。规则追加到系统提示词末尾。"}),
+            "prompt_order": (list(PROMPT_ORDERS), {"default": "Anima 社区编排", "tooltip": "仅标签模式生效。Anima 社区编排：按角色组织外貌、服装、动作，明确互动关系；SDXL / Illustrious 编排：突出主体和目标外观，保留触发词与权重；自动编排：通用画面重点判断；关闭：保留原文顺序。规则追加到系统提示词末尾。"}),
         }}
 
     RETURN_TYPES = ("STRING",)
